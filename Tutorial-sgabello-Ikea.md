@@ -29,5 +29,23 @@ Si parte inizialmente da una box in cui si inclina un lato corto. Si aggiunge un
 Poi si generano i buchi rispettivamente nei lati obliqui e uno posto centralmente secondo quanto spiegato al punto _1.GENERAZIONE BUCHI_. Infine si usa il comando **crease** con valore **1** per i confini e gli ottagoni dei buchi.
 
 # MODELLAZIONE GAMBA DESTRA, GAMBA SINISTRA E ELEMENTO DI UNIONE
+![](https://github.com/giorgialicari/labmod17_ex2/blob/master/img/tutorial/9.PNG)
+Si parte da una box, si clicca il tasto destro per il comando **converto to editable poly**, si seleziona il bordo e con il comando **move** e **shift **si inclina il pezzo.
+
+![](https://github.com/giorgialicari/labmod17_ex2/blob/master/img/tutorial/11.PNG)
+Si aggiungono 3 loop verticali e 3 loop orizzontali in corrispondenza dei punti in cui si generano i buchi per le viti.
+SI creano i loop come spiegato nel punto _1.GENERAZIONE BUCHI_. 
+
+![](https://github.com/giorgialicari/labmod17_ex2/blob/master/img/tutorial/14.PNG)
+Poi si estrudono i loop con il comando **move** e **shift** e si scalano verso l'interno con il comando **scale**.
+
+![](https://github.com/giorgialicari/labmod17_ex2/blob/master/img/tutorial/12.PNG)
+Con il comando **mirror** si generano le due gambe del tavolo.
+
+![](https://github.com/giorgialicari/labmod17_ex2/blob/master/img/tutorial/13.PNG)
+Infine con il comando attach si congiungono le gambe selezionando i relativi bordi.
+Per concludere si aggiungono i buchi nell'elemento orizzontale che congiunge le due gambe.
+
+
 
 
