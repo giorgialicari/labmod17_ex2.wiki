@@ -39,12 +39,13 @@ SI creano i loop come spiegato nel punto _1.GENERAZIONE BUCHI_.
 ![](https://github.com/giorgialicari/labmod17_ex2/blob/master/img/tutorial/14.PNG)
 Poi si estrudono i loop con il comando **move** e **shift** e si scalano verso l'interno con il comando **scale**.
 
-![](https://github.com/giorgialicari/labmod17_ex2/blob/master/img/tutorial/12.PNG)
-Con il comando **mirror** si generano le due gambe del tavolo.
-
 ![](https://github.com/giorgialicari/labmod17_ex2/blob/master/img/tutorial/13.PNG)
-Infine con il comando attach si congiungono le gambe selezionando i relativi bordi.
+Con il comando **mirror** si generano le due gambe del tavolo.
+Infine con il comando **attach** si congiungono le gambe selezionando i relativi bordi.
 Per concludere si aggiungono i buchi nell'elemento orizzontale che congiunge le due gambe.
+
+# TAVOLO COMPLETO 
+![](https://github.com/giorgialicari/labmod17_ex2/blob/master/img/tutorial/a.PNG)
 
 
 
